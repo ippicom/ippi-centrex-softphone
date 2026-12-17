@@ -1,0 +1,9 @@
+.DS_Store
+build/
+xcuserdata/
+*.xcuserstate
+*.pen
+
+# Secrets — copy from .example files and fill in your values
+ippi Centrex Softphone/Utilities/Secrets.swift
+ippi Centrex Softphone/GoogleService-Info.plist
